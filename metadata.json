@@ -1,0 +1,6 @@
+{
+  "name": "Hương Sắc Cố Đô Huế — Du Lịch & Ẩm Thực",
+  "description": "Trang web tương tác khám phá du lịch, di sản 3D và tinh hoa ẩm thực Thừa Thiên Huế dành cho học sinh và du khách.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
